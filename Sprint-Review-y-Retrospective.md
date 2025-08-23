@@ -28,6 +28,26 @@ Los cambios incluyeron:
 
 Como resultado, el sitio **LigaDevPro** ahora ofrece una experiencia de usuario uniforme y funcional desde cualquier dispositivo, sin pérdida de estructura ni legibilidad. Esto representa un avance significativo en términos de **calidad del producto entregado**.
 
+---
+
+# 📦 Release – Sprint 3
+El incremento correspondiente al Sprint 3 se centró en la componentización del sitio en Angular, migrando cada sección a su respectivo componente para lograr una estructura más dinámica, modular y mantenible.
+
+Los cambios incluyeron:
+
+- Migración de las secciones About, Dashboard, Home, Navbar, Login y Register a componentes individuales en Angular.
+
+- Configuración de rutas para garantizar la navegación fluida entre los distintos componentes.
+
+- Ajustes de estilo y mejoras en la interactividad de la interfaz.
+
+- Pruebas de usabilidad y navegación en diferentes entornos (PC y dispositivos móviles).
+
+- Como resultado, el sistema ahora cuenta con una base sólida en Angular, lo que facilita la escalabilidad y asegura una experiencia de usuario más dinámica, atractiva y ordenada.
+
+- Validaciones en las secciones de login y register.
+
+---
 
 # 🔄 Retrospective – Sprint 1
 
@@ -66,3 +86,34 @@ En la retrospectiva del **Sprint 2**, se evaluó el trabajo enfocado en lograr l
 - **Fecha:** 8 de junio de 2025  
 - **Asistentes:** Agustin Emanuel Ceballos - Ignacio Matías Cantoni - Miguel Ivan Scaccia - Walter Rodrigo Rojas - Pablo Emanuel Peralta - Juan Manuel Machado 
 - **Plan de acción:** Consolidar clases reutilizables para estilos responsive y planificar más detalladamente la distribución de tareas al iniciar el Sprint 3.
+
+---
+
+# 🔄 Retrospective – Sprint 3
+
+Durante la retrospectiva del Sprint 3, el equipo reflexionó sobre el trabajo realizado en la migración a componentes de Angular.
+
+## ✅ Qué salió bien
+
+- Se cumplió con el objetivo de migrar todas las secciones planificadas a componentes.
+- La organización del trabajo permitió avanzar de manera ordenada en cada módulo.
+- La comunicación entre los integrantes se mantuvo constante, resolviendo dudas técnicas rápidamente.
+- El uso de ramas específicas para cada componente evitó conflictos al momento de integrar cambios.
+
+## ⚠️ Qué podría mejorarse
+
+- Algunos integrantes encontraron dificultades iniciales con la configuración de rutas en Angular.
+- Faltó mayor documentación en los commits sobre cambios específicos realizados.
+- Hubo pequeños retrasos en la migración de Login y Register por problemas de dependencias.
+
+## 📝 Registro de la ceremonia
+
+Fecha: 28 de junio de 2025
+
+Asistentes: Agustín Emanuel Ceballos – Ignacio Matías Cantoni – Miguel Iván Scaccia – Walter Rodrigo Rojas – Pablo Emanuel Peralta – Juan Manuel Machado
+
+Plan de acción:
+
+- Realizar una revisión conjunta de la configuración de rutas antes de cerrar el próximo Sprint.
+
+- Fortalecer las pruebas de integración para detectar conflictos de dependencias con antelación.
