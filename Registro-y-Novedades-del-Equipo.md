@@ -29,11 +29,11 @@ Se sigue una metodología ágil basada en Scrum con reuniones mensuales y revisi
 - **04/06/2025**: Se realizó la Sprint Review y se documentó el release del Sprint 2 en la Wiki. / *Todos los integrantes presentes.*
 - **08/06/2025**: Se llevó a cabo la Sprint Retrospective del Sprint 2. / *Todos los integrantes presentes.*
 
--10/08/2025: Se migró la estructura del About y Home a componentes en Angular. / Scaccia Miguel, Peralta Pablo.
--11/08/2025: Se migró la estructura del Dashboard y Navbar a componentes en Angular. / Ignacio Matías Cantoni, Ceballos Agustin.
--13/08/2025: Se migró la estructura de Login y Register a componentes en Angular. / Rojas Walter Rodrigo, Juan Manuel Machado.
--23/08/2025: Se realizaron pruebas de navegación entre componentes y se corrigieron inconsistencias en las rutas. / Scaccia Miguel, Juan Manuel Machado.
--23/08/2025: Se ajustaron detalles de estilo y se mejoró la interactividad en la UI para mayor dinamismo. / Rojas Walter Rodrigo, Ignacio Matías Cantoni.
--24/08/2025: Se documentó la finalización de la US14 en la Wiki del proyecto. / Ignacio Matías Cantoni, Scaccia Miguel.
--27/08/2025: Se realizó la Sprint Review del Sprint 3 y se presentó la versión actual en el entorno de pruebas. / Todos los integrantes presentes.
--28/08/2025: Se llevó a cabo la Sprint Retrospective del Sprint 3. / Todos los integrantes presentes.
+- **10/08/2025**: Se migró la estructura del About y Home a componentes en Angular. / Scaccia Miguel, Peralta Pablo.
+- **11/08/2025**: Se migró la estructura del Dashboard y Navbar a componentes en Angular. / Ignacio Matías Cantoni, Ceballos Agustin.
+- **13/08/2025**: Se migró la estructura de Login y Register a componentes en Angular. / Rojas Walter Rodrigo, Juan Manuel Machado.
+- **23/08/2025**: Se realizaron pruebas de navegación entre componentes y se corrigieron inconsistencias en las rutas. / Scaccia Miguel, Juan Manuel Machado.
+- **23/08/2025**: Se ajustaron detalles de estilo y se mejoró la interactividad en la UI para mayor dinamismo. / Rojas Walter Rodrigo, Ignacio Matías Cantoni.
+- **24/08/2025**: Se documentó la finalización de la US14 en la Wiki del proyecto. / Ignacio Matías Cantoni, Scaccia Miguel.
+- **27/08/2025**: Se realizó la Sprint Review del Sprint 3 y se presentó la versión actual en el entorno de pruebas. / Todos los integrantes presentes.
+- **28/08/2025**: Se llevó a cabo la Sprint Retrospective del Sprint 3. / Todos los integrantes presentes.
