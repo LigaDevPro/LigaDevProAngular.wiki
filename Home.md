@@ -40,7 +40,7 @@ Desarrollar una plataforma web que permita registrar equipos y jugadores, automa
 
 - [x] Documento de requerimientos
 - [x] Historias de usuario
-- [ ] Desarrollo de funcionalidades
+- [x] Desarrollo de funcionalidades
 - [ ] Pruebas de integración
 - [ ] Entrega final
 
