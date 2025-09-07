@@ -37,3 +37,4 @@ Se sigue una metodología ágil basada en Scrum con reuniones mensuales y revisi
 - **24/08/2025**: Se documentó la finalización de la US14 en la Wiki del proyecto. / Ignacio Matías Cantoni, Scaccia Miguel.
 - **27/08/2025**: Se realizó la Sprint Review del Sprint 3 y se presentó la versión actual en el entorno de pruebas. / Todos los integrantes presentes.
 - **28/08/2025**: Se llevó a cabo la Sprint Retrospective del Sprint 3. / Todos los integrantes presentes.
+- **07/09/2025**: Se realizaron cambios en la estructura del proyecto: primero se reorganizó el HTML, luego el CSS, y finalmente se agregaron las imágenes de los integrantes en la sección *Quiénes Somos*. / Ignacio Matías Cantoni, Scaccia Miguel, Ceballos Agustin. 
