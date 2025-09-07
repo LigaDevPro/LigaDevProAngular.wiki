@@ -85,6 +85,13 @@ Ramas Principales
 * Solo se actualiza mediante merges desde la rama develop cuando una versión está lista para ser lanzada.
 * No se permite hacer commits directos en esta rama.
 
+> release
+* Rama intermedia entre `develop` y `main`.  
+* Se crea cuando se decide preparar una nueva versión del proyecto.  
+* Aquí se realizan pruebas finales, ajustes menores y preparación de documentación antes de pasar a producción.  
+* Una vez validada, se hace *merge* a `main` y se genera un **tag de versión** (ejemplo: `v1.0.0`).  
+* También puede recibir *fixes* críticos detectados durante la fase de pruebas antes de liberar la versión.  
+
 > develop
 
 * Rama de integración para el desarrollo activo.
