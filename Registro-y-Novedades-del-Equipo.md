@@ -38,4 +38,13 @@ Se sigue una metodología ágil basada en Scrum con reuniones mensuales y revisi
 - **27/08/2025**: Se realizó la Sprint Review del Sprint 3 y se presentó la versión actual en el entorno de pruebas. / Todos los integrantes presentes.
 - **28/08/2025**: Se llevó a cabo la Sprint Retrospective del Sprint 3. / Todos los integrantes presentes.
 - **07/09/2025**: Se realizaron cambios en la estructura del proyecto: primero se reorganizó el HTML, luego el CSS, y finalmente se agregaron las imágenes de los integrantes en la sección *Quiénes Somos*. / Ignacio Matías Cantoni, Scaccia Miguel, Ceballos Agustin.
-- **07/09/2025**: Se lanzó la primera release del proyecto v 1.0.0. / Todos los integrantes presentes.
+- **07/09/2025**: Se lanzó la primera release del proyecto v0.1.0. / Todos los integrantes presentes.
+- **08/09/2025**: Se planificó el Sprint 4, definiendo como objetivo principal la creación de una API de prueba y la implementación de servicios para consumirla mediante peticiones GET. / Todos los integrantes presentes.
+- **09/09/2025**: Se avanzó en la tarea T15-A con la creación del servicio en Angular para realizar peticiones GET a la API de prueba. / Ignacio Matías Cantoni, Scaccia Miguel.
+- **11/09/2025**: Se creó Modelos para la estructura de datos de Equipo, Jugador, Partido, Torneo y Usuario.
+
+ / Ceballos, Agustin.
+- **12/09/2025**: Se realizaron implementaciones de Servicios en los apartados Dashboard, y los formularios. / Rojas Walter Rodrigo, Juan Manuel Machado, Peralta Pablo.
+- **14/09/2025**: Se llevó a cabo la Sprint Review del Sprint 4, presentando la integración de la API y el consumo de datos mediante GET en el entorno de pruebas. / Todos los integrantes presentes.
+- **15/09/2025**: Se realizó la Sprint Retrospective del Sprint 4, donde se identificaron fortalezas en la modularidad del código y se propuso mejorar la documentación de futuras integraciones. / Todos los integrantes presentes.
+
