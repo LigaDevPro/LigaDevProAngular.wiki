@@ -87,4 +87,28 @@ Permite cargar el resultado final de un partido disputado dentro de un torneo, i
 
 ![DIAGRAMA DE CLASES](https://github.com/user-attachments/assets/dc13d648-14e7-4eb7-a379-628bcb039273)
 
+# DIAGRAMA DE CLASES AVANZADO
+
+<img width="753" height="1093" alt="DIAGRAMA DE CLASE" src="https://github.com/user-attachments/assets/943d0b4e-17c9-49cc-8410-9e636dd8f4f0" />
+
+# DIAGRAMA DE PAQUETES+CLASES
+
 <a href="https://ibb.co/7xKKd4Fj"><img src="https://i.ibb.co/Xfttr8Tj/DIAGRAMA-DE-PAQUETES-CLASES.png" alt="DIAGRAMA-DE-PAQUETES-CLASES" border="0"></a>
+
+# BASE DE DATOS
+
+## DIAGRAMA ER LÓGICO
+
+<img width="947" height="698" alt="DIAGRAMA ER-VISUAL LigaDevPro" src="https://github.com/user-attachments/assets/6d14fc10-28b1-49d3-a735-01c1b24563ea" />
+
+### LINK AL DIAGRAMA ER
+
+https://dbdiagram.io/d/DIAGRAMA-ER-LIGADEVPRO-68c70fc5841b2935a684d2d9
+
+## DIAGRAMA BD FÍSICO
+
+[Fisico-ScriptBD.sql](https://github.com/user-attachments/files/22323191/Fisico-ScriptBD.sql)
+
+
+
+
