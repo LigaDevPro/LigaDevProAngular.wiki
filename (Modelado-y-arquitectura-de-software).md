@@ -86,3 +86,5 @@ Permite cargar el resultado final de un partido disputado dentro de un torneo, i
 # DIAGRAMA DE CLASES
 
 ![DIAGRAMA DE CLASES](https://github.com/user-attachments/assets/dc13d648-14e7-4eb7-a379-628bcb039273)
+
+<a href="https://ibb.co/7xKKd4Fj"><img src="https://i.ibb.co/Xfttr8Tj/DIAGRAMA-DE-PAQUETES-CLASES.png" alt="DIAGRAMA-DE-PAQUETES-CLASES" border="0"></a>
