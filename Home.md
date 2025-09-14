@@ -12,7 +12,7 @@ Desarrollar una plataforma web que permita registrar equipos y jugadores, automa
 
 - [📋 Registro y Novedades del equipo](https://github.com/LigaDevPro/LigaDevProAngular/wiki/Registro-y-Novedades-del-Equipo)
 - [📄 Documento IEEE830](https://github.com/LigaDevPro/LigaDevProAngular/wiki/Documento-IEEE830)
-- [🧩 Historias de Usuario](https://github.com/LigaDevPro/LigaDevProAngular/wiki/Historias-de-Usuario)
+- [🧩 Historias de Usuario (Daily, Planning y Review)](https://github.com/LigaDevPro/LigaDevProAngular/wiki/Historias-de-Usuario)
 
 ---
 
