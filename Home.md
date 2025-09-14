@@ -12,7 +12,7 @@ Desarrollar una plataforma web que permita registrar equipos y jugadores, automa
 
 - [📋 Registro y Novedades del equipo](https://github.com/LigaDevPro/LigaDevProAngular/wiki/Registro-y-Novedades-del-Equipo)
 - [📄 Documento IEEE830](https://github.com/LigaDevPro/LigaDevProAngular/wiki/Documento-IEEE830)
-- [🧩 Historias de Usuario (Daily, Planning y Review)](https://github.com/LigaDevPro/LigaDevProAngular/wiki/Historias-de-Usuario)
+- [🧩 Historias de Usuario (Daily, Planning y Review)](https://github.com/LigaDevPro/LigaDevProAngular/wiki/Historias-de-Usuario-(Daily,-Planning-y-Review))
 
 ---
 
@@ -48,7 +48,7 @@ Desarrollar una plataforma web que permita registrar equipos y jugadores, automa
 ## 📋 Registro de Daily de los Sprints
 
 Documentamos las reuniones diarias realizadas, detallando el progreso de las tareas asignadas, los impedimentos identificados, las acciones planificadas y las asistencias de los miembros del equipo.
-[Registro](https://github.com/LigaDevPro/LigaDevProAngular/wiki/Historias-de-Usuario)
+[Registro](https://github.com/LigaDevPro/LigaDevProAngular/wiki/Historias-de-Usuario-(Daily,-Planning-y-Review))
 
 ---
 
