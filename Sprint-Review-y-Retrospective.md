@@ -49,6 +49,19 @@ Los cambios incluyeron:
 
 ---
 
+# 📦 Release – Sprint 4
+El incremento correspondiente al Sprint 4 se centró en la creación de una **API de prueba** y la implementación de servicios en Angular para consumirla mediante peticiones **GET**, logrando la comunicación entre el frontend y la capa de datos.
+
+Los cambios incluyeron:
+
+- Desarrollo de una API de prueba para gestionar datos de forma estructurada.  
+- Creación de servicios en Angular con `HttpClient` para realizar peticiones GET.  
+- Integración del servicio en un componente del frontend para mostrar datos dinámicos.
+
+Como resultado, el sistema ahora obtiene información dinámica desde una API, lo que mejora la **interactividad**, aporta **modularidad** al proyecto y sienta las bases para futuras integraciones con APIs reales.
+
+---
+
 # 🔄 Retrospective – Sprint 1
 
 Durante la retrospectiva del **Sprint 1**, el equipo reflexionó sobre el trabajo realizado en la construcción de la base del sitio web **LigaDevPro**. A continuación, se resumen los principales puntos discutidos:
@@ -117,3 +130,21 @@ Plan de acción:
 - Realizar una revisión conjunta de la configuración de rutas antes de cerrar el próximo Sprint.
 
 - Fortalecer las pruebas de integración para detectar conflictos de dependencias con antelación.
+
+---
+
+# 🔄 Retrospective – Sprint 4
+Durante la retrospectiva del **Sprint 4**, el equipo reflexionó sobre el trabajo realizado en la integración de la API y el consumo de servicios en Angular. A continuación, se resumen los principales puntos discutidos:
+
+## ✅ Qué salió bien
+- Se logró implementar la API de prueba y conectarla exitosamente con el frontend.  
+- La modularidad del código mejoró, facilitando escalabilidad y mantenibilidad.  
+- Buena comunicación del equipo para resolver impedimentos rápidamente.  
+
+## ⚠️ Qué podría mejorarse
+- Documentar con detalle los endpoints y el flujo de datos. 
+
+## 📝 Registro de la ceremonia
+- **Fecha:** 15 de septiembre de 2025  
+- **Asistentes:** Agustín Emanuel Ceballos - Ignacio Matías Cantoni - Miguel Iván Scaccia - Walter Rodrigo Rojas - Pablo Emanuel Peralta - Juan Manuel Machado  
+- **Plan de acción:** Mejorar la documentación técnica y mejoras futuras mediante el uso de APIs externas.
