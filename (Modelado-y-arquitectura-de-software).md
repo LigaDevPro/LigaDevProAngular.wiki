@@ -99,7 +99,7 @@ Permite cargar el resultado final de un partido disputado dentro de un torneo, i
 
 ## DER (LÓGICO)
 
-<img width="1476" height="924" alt="DIAGRAMA DER" src="https://github.com/user-attachments/assets/5f634614-6420-479a-a77e-009b178c6f57" />
+<img width="1080" height="720" alt="DIAGRAMA DER" src="https://github.com/user-attachments/assets/feaef917-96ee-4f68-a85f-792fe391f75e" />
 
 ### LINK MODELO RELACIONAL
 
