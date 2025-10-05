@@ -99,11 +99,11 @@ Permite cargar el resultado final de un partido disputado dentro de un torneo, i
 
 ## DER (LÓGICO)
 
-<img width="947" height="698" alt="DIAGRAMA ER-VISUAL LigaDevPro" src="https://github.com/user-attachments/assets/6d14fc10-28b1-49d3-a735-01c1b24563ea" />
+<img width="1476" height="924" alt="DIAGRAMA DER" src="https://github.com/user-attachments/assets/5f634614-6420-479a-a77e-009b178c6f57" />
 
-### LINK AL DER
+### LINK MODELO RELACIONAL
 
-https://dbdiagram.io/d/DIAGRAMA-ER-LIGADEVPRO-68c70fc5841b2935a684d2d9
+https://dbdiagram.io/d/68e2de2cd2b621e4225b3e45
 
 ## DIAGRAMA BD (FÍSICO)
 
