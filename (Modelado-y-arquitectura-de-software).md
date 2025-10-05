@@ -97,7 +97,7 @@ Permite cargar el resultado final de un partido disputado dentro de un torneo, i
 
 # BASE DE DATOS
 
-## DIAGRAMA ER LÓGICO
+## DER (LÓGICO)
 
 <img width="947" height="698" alt="DIAGRAMA ER-VISUAL LigaDevPro" src="https://github.com/user-attachments/assets/6d14fc10-28b1-49d3-a735-01c1b24563ea" />
 
@@ -105,7 +105,7 @@ Permite cargar el resultado final de un partido disputado dentro de un torneo, i
 
 https://dbdiagram.io/d/DIAGRAMA-ER-LIGADEVPRO-68c70fc5841b2935a684d2d9
 
-## DIAGRAMA BD FÍSICO
+## DIAGRAMA BD (FÍSICO)
 
 [Fisico-ScriptBD.sql](https://github.com/user-attachments/files/22323191/Fisico-ScriptBD.sql)
 
