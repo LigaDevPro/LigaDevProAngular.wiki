@@ -102,7 +102,7 @@ Modelo Conceptual (DER)
 Representa las entidades principales del sistema (Usuario, Rol, Torneo, Equipo, Partido, Resultado, etc.) y sus relaciones.
 Permite identificar las dependencias entre los módulos de gestión de torneos, equipos y estadísticas.
 
-<img width="1080" height="768" alt="DIAGRAMA ER LIGADEVPRO" src="https://github.com/user-attachments/assets/68c71697-7f55-46eb-b3f3-6ece7c80e00f" />
+<img width="1080" height="768" alt="DIAGRAMA ER LIGADEVPRO" src="https://github.com/user-attachments/assets/5e7aea5f-3af3-49f1-9f60-f5bd5926d973" />
 
 ### LINK MODELO RELACIONAL
 
