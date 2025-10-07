@@ -98,6 +98,9 @@ Permite cargar el resultado final de un partido disputado dentro de un torneo, i
 # BASE DE DATOS
 
 ## DER (LÓGICO)
+Modelo Conceptual (DER)
+Representa las entidades principales del sistema (Usuario, Rol, Torneo, Equipo, Partido, Resultado, etc.) y sus relaciones.
+Permite identificar las dependencias entre los módulos de gestión de torneos, equipos y estadísticas.
 
 <img width="1080" height="768" alt="DIAGRAMA ER LIGADEVPRO" src="https://github.com/user-attachments/assets/68c71697-7f55-46eb-b3f3-6ece7c80e00f" />
 
