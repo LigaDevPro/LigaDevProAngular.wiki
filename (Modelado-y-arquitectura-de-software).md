@@ -110,7 +110,9 @@ https://dbdiagram.io/d/DIAGRAMA-ER-LIGADEVPRO-68e2de2cd2b621e4225b3e45
 
 ## DIAGRAMA BD (FÍSICO)
 
-[Fisico-ScriptBD.sql](https://github.com/user-attachments/files/22712660/Fisico-ScriptBD.sql)
+[Fisico-ScriptBD.sql](https://github.com/user-attachments/files/22755750/Fisico-ScriptBD.sql)
+
+
 
 
 
