@@ -62,6 +62,22 @@ Como resultado, el sistema ahora obtiene información dinámica desde una API, l
 
 ---
 
+# 📦 Release – Sprint 5
+
+El incremento correspondiente al **Sprint 5** se centró en la **implementación del backend con Django** y la **integración con el frontend Angular**, consolidando la arquitectura del sistema y estableciendo la comunicación completa entre ambas capas.
+
+Los principales avances fueron:
+
+- Configuración del entorno de desarrollo con Django.  
+- Creación de los modelos de datos iniciales y sus migraciones.  
+- Implementación de vistas, rutas y serializers para la gestión de entidades del sistema.  
+- Integración del backend con el frontend mediante peticiones **GET** y **POST**.  
+- Verificación del correcto flujo de datos entre Angular y la API de Django.
+
+Como resultado, el sistema ahora cuenta con una base sólida para el backend, una API funcional y estructurada, y la conexión directa con el frontend, lo que permite expandir el proyecto con nuevas funcionalidades y persistencia real de datos.
+
+---
+
 # 🔄 Retrospective – Sprint 1
 
 Durante la retrospectiva del **Sprint 1**, el equipo reflexionó sobre el trabajo realizado en la construcción de la base del sitio web **LigaDevPro**. A continuación, se resumen los principales puntos discutidos:
@@ -148,3 +164,24 @@ Durante la retrospectiva del **Sprint 4**, el equipo reflexionó sobre el trabaj
 - **Fecha:** 15 de septiembre de 2025  
 - **Asistentes:** Agustín Emanuel Ceballos - Ignacio Matías Cantoni - Miguel Iván Scaccia - Walter Rodrigo Rojas - Pablo Emanuel Peralta - Juan Manuel Machado  
 - **Plan de acción:** Mejorar la documentación técnica y mejoras futuras mediante el uso de APIs externas.
+
+---
+
+# 🔄 Retrospective – Sprint 5
+
+Durante la retrospectiva del **Sprint 5**, el equipo analizó los avances logrados con la integración del backend Django y la conexión con Angular. Se destacaron mejoras significativas en la organización del código y en la coordinación de tareas técnicas.
+
+## ✅ Qué salió bien
+- Se logró con éxito la configuración e integración del backend con el frontend.  
+- La comunicación entre los integrantes fue fluida y constante.  
+- Se cumplieron los objetivos planificados dentro del tiempo estipulado.  
+- Se mejoró la comprensión general del trabajo con frameworks (**Django + Angular**).  
+
+## ⚠️ Qué podría mejorarse
+- En algunos casos se presentaron dificultades para resolver conflictos entre dependencias del entorno.    
+- Se propone destinar más tiempo a pruebas de integración entre módulos.  
+
+## 📝 Registro de la ceremonia
+- **Fecha:** 15 de octubre de 2025  
+- **Asistentes:** Agustin Emanuel Ceballos - Ignacio Matías Cantoni - Miguel Ivan Scaccia - Walter Rodrigo Rojas - Pablo Emanuel Peralta - Juan Manuel Machado  
+- **Plan de acción:** Mejorar la gestión de dependencias y continuar optimizando la comunicación entre los equipos frontend y backend.  
