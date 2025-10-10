@@ -33,6 +33,7 @@ Desarrollar una plataforma web que permita registrar equipos y jugadores, automa
 - Angular
 - Git / GitHub
 - TypeScript
+- Django
 
 ---
 
@@ -41,7 +42,7 @@ Desarrollar una plataforma web que permita registrar equipos y jugadores, automa
 - [x] Documento de requerimientos
 - [x] Historias de usuario
 - [x] Desarrollo de funcionalidades
-- [ ] Pruebas de integración
+- [x] Pruebas de integración
 - [ ] Entrega final
 
 ---
