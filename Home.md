@@ -43,7 +43,7 @@ Desarrollar una plataforma web que permita registrar equipos y jugadores, automa
 - [x] Historias de usuario
 - [x] Desarrollo de funcionalidades
 - [x] Pruebas de integración
-- [ ] Entrega final
+- [x] Entrega final
 
 ---
 ## 📋 Registro de Daily de los Sprints
